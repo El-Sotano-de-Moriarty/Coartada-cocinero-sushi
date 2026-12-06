@@ -4,7 +4,7 @@ clavier: false
 
 # Coartada de Pedro
 
-> Jin, el cocinero de sushi, ha declarado que estuvo en el Mercado Central de 16:30 a 18:00 comprando atún".
+> Marcos, el técnico de seguridad del rocódromo, ha declarado que estuvo en el rocódromo de 17:00 a 19:30 comprobando las cosas".
 >
 > Comprueba si su coartada se sostiene.
 >
@@ -13,52 +13,36 @@ clavier: false
 ## Menú
 Elige a quién quieres llamar:
 
-1. [Llamar al pescadero](pescadero)
-2. [Llamar al ayudante del pescadero](pinche)
-3. [Llamar a la frutera](frutera)
-4. [Llamar al guardia de seguridad del mercado](guardia_mercado)
-5. [Llamar a la florista](florista)
-6. [Llamar al barrendero de la puerta](barrendero)
+1. [Llamar al compañero de trabajo, Luis](compañero)
+2. [Llamar al recepcionista](recepcionista)
+3. [Llamar al técnico](tecnico)
+4. [Llamar a la guardia de seguridad](guardia)
 
-## pescadero
-"¿Jin? Sí, vino sobre las 16:35. Me pidió dos lomos de salmón, no de atún. Me dijo que lo apuntara a la cuenta del restaurante. Se fue corriendo a las 16:40."
+## compañero
+"¿Marcos? Sí, estuvo por aquí hasta las 17:50. Me dijo que tenía un recado y se piró. No volvió a aparecer por aquí."
 
 1. [Colgar y volver a marcar](Menú)
 
-## pinche
-"¿El cocinero de sushi? No, ni idea. Yo estoy en la trastienda cortando pescado. Oiga, ¿usted no habrá visto un salmón entero que ha desaparecido? Porque aquí hay mucho listo..."
+## recepcionista
+"Marcos es el encargado de revisar el equipo nuevo. Hoy lo he visto en la zona de bloques. Estaba manipulando las presas de uno de los circuitos. Me pareció raro, porque esas presas las iba a utilizar su amiga, Marina, y estaban flojas... como si alguien las hubiera aflojado a propósito."
 
 1. [Colgar y volver a marcar](Menú)
 
-## frutera
-"¿Jin? ¿Por qué me pregunta por Jin? Yo no sé nada de él. No compra fruta aquí. ¿Es que ha hecho algo malo? Yo estaba trabajando, ¿eh? A mi no me culpe de nada."
+## tecnico
+"Yo estaba en el almacén. Marcos vino a por unas herramientas y lo vi trasteando con las cuerdas nuevas. Le pregunté qué hacía y me dijo que estaba revisando los nudos. Pero cuando fui a comprobar las cuerdas más tarde, una de ellas tenía un corte profundo en la funda. Si alguien se cuelga de eso... se mata."
 
 1. [Colgar y volver a marcar](Menú)
 
-## guardia_mercado
-"Estoy mirando las cámaras del parking... Sí, aquí está. Jin entró a las 16:30 y salió a las 16:42. Iba corriendo y casi me tira el café. No volvió a entrar. ¿Eso es importante?"
+## guardia
+"¿Marcos? Sí, salió a las 17:50. Yo estaba en la puerta. Salió con el brazo sano. Paró un taxi en la puerta y le oí decirle al taxista que lo llevara a un bar. Conozco ese bar y sé que está a dos calles del restaurante."
 
-1. [Colgar y volver a marcar](Menú)
-
-## florista
-"Ah, sí, ese chico tan serio. Pasó a las 16:45 y me compró un ramo de lilas blancas. Me extrañó, porque siempre paga el dinero justo y ese día hasta me dio propina. Me dijo que iba a visitar a alguien especial."
-
-1. [Colgar y volver a marcar](Menú)
-
-## barrendero
-"Lo vi salir del mercado a las 16:42 y coger un taxi. Le oí indicarle al taxista que lo llevara al cementerio. Me extrañó, porque llevaba prisa y no llevaba bolsas de la compra, solo las flores."
-
-1. [Seguir la pista del taxi y llamar al guardia del cementerio](cementerio)
+1. [Seguir la pista del taxi y llamar al bar](bar)
 2. [Colgar y volver a marcar](Menú)
 
-## cementerio
-"¿Jin? Sí, estuvo aquí de 16:50 a 18:10. En la tumba de su mujer. Hablé con él un momento, me dijo que venía a traerle sus flores favoritas. No se movió de allí en todo el rato."
+## bar
+"¿Marcos? Sí, llegó aquí sobre las 18:15. Se sentó en la barra y a los cinco minutos apareció Juan Carlos, el camarero del Benimaki. Al principio solo hablaron, pero después empezaron a discutir a gritos. Juan Carlos le dijo que ni se le ocurriera hacer daño a Marina, y Marcos le dijo que haría lo que le diera la gana. Sobre las 18:30 la discusión se calentó tanto que llegaron a las manos. Juan Carlos le retorció el brazo a Marcos. Ahí tuvimos que pararlos. Un cliente habitual se llevó a Marcos al hospital porque lo del brazo tenía mala pinta."
 
 1. [Anotar en la libreta](acta)
 
 ## acta
-📋 COARTA DE JIN REFUTADA Y COMPROBADA
-
-Jin mintió: no estuvo en el mercado de 16:30 a 18:00. Salió a las 16:42 y se fue al cementerio.
-
-El guardia del cementerio lo sitúa allí de 16:50 a 18:10.
+📋 ANOTA TUS DESCUBRIMIENTOS EN TU HOJA DE PISTAS
