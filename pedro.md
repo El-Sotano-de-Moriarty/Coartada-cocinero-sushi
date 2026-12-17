@@ -4,57 +4,57 @@ clavier: false
 
 # Coartada de Pedro
 
-> Miguel García ha declarado que cenó con su amigo en la casa de éste.
+> Cindy ha declarado que estuvo toda la tarde compras en el Centro Comercial Arena. Según su declaración, llegó a las 17:00 al centro comercial y se fue a las 19:55.
 >
 > Comprueba si su coartada se sostiene.
 >
 > 1. [Comenzar la llamada](Menú)
 
 ## Menú
-Sí, Miguel vino a cenar a casa.
+Elige a quien quieres llamar.
 
-1. [¿A qué hora llegó?](hora)
-2. [¿Qué comieron](comida)
-3. [¿Qué bebieron?](bebida)
-4. [¿Qué hicieron después de cenar?](trascena)
+1. [Llamar al médico de Cindy](medico)
+2. [Llamar al guardia de cámaras del CC Arena](camaras)
+3. [Llamar al hombre de la limpieza del CC Arena](limpieza)
+4. [Llamar a la cajera de una tienda de ropa del CC Arena](ropa)
+5. [Llamar al guardia de la puerta de CC Arena](puerta)
 
-## hora
-"Sobre las once menos veinte. No salió de mi casa en ningún momento. Estuvimo0s todo el rato juntos y yo lo vi todo el tiempo."
+## medico
+"¿Cindy? Sí, es mi paciente. Tiene una insuficiencia renal grave y necesita un trasplante. Le dije que por la lista de espera tardaría alrededor de un año. Me consta que estaba muy desesperada y que buscaba alternativas por fuera. No sé más, yo solo llevo su caso clínico."
 
-1. [Hacer otra pregunta](Menú)
-2. [Terminar interrogatorio](acta)
+1. [Colgar y volver a marcar](Menú)
+2. [Terminar las llamadas](acta)
 
-## comida
-"Unas pizzas."
+## camaras
+"Estoy revisando las grabaciones del Centro Comercial Arena. Cindy aparece en las cámaras a las 18:25, no antes. Entró por la puerta principal llevando una nevera portátil de mano y se fue directa a la zona de tiendas. Ah, y una cosa curiosa: sobre las 18:00 también vi por aquí a Laura, la camarera del restaurante, comprando. ¿Es relevante?"
 
-1. [¿De qué eran las pizzas?](pizzas)
-2. [Hacer otra pregunta](Menú)
-3. [Terminar interrogatorio](acta)
+1. [Colgar y volver a marcar](Menú)
+2. [Terminar las llamadas](acta)
 
-## bebida
-"Cerveza. ¿Qué si no?"
+## limpieza
+"Yo barro desde las 17:00. Pasa mucha gente con bolsas y con carritos. No me fijo en las caras. ¿Buscan a alguien? Aquí todo el mundo va con prisa."
 
-1. [Hacer otra pregunta](Menú)
-2. [Terminar interrogatorio](acta)
+1. [Colgar y volver a marcar](Menú)
+2. [Terminar las llamadas](acta)
 
-## trascena
-"Vimos la tele. Echaban una peli antigua de Van Damme, así que la vimos. Me flipa Van Damme."
+## ropa
+"¿Cindy? No, no la he visto por aquí. Yo entro a las 18:00 y en mi turno no ha pasado. Pero a Laura, la camarera, si la vi sobre las 18:00 en la tienda de al lado mirando regalos. ¿Pasa algo con ellas dos?"
 
-1. [¿Qué pasó después de ver la televisión?](tele)
-2. [Hacer otra pregunta](Menú)
-3. [Terminar interrogatorio](acta)
+1. [Colgar y volver a marcar](Menú)
+2. [Terminar las llamadas](acta)
 
-## pizzas
-"De pepperoni y cuatro quesos. Las compré en el supermercado y las saqué del congelador diez minutos antes de hacerlas. Así quedan mejor cuando las haces. Yo sé de estas cosas."
+## puerta
+"¿La administradora del restaurante? Sí, la vi salir sobre las 19:05. Llevaba la nevera de mano consigo. Paró un taxi en la puerta y la oí darle una dirección: la calle de la Cafetería El Rincón, cerca de la avenida. Se montó y se fue."
 
-1. [Hacer otra pregunta](Menú)
-2. [Terminar interrogatorio](acta)
+1. [Seguir la pista del taxi y llamar al dueño de la cafetería](cafeteria)
+2. [Colgar y volver a marcar](Menú)
+3. [Terminar las llamadas](acta)
 
-## tele
-"Miguel se cogió un taxi y se fue a su casa. Serían las tres o las cuatro de la madrugada."
+## cafeteria
+"Sí, vi a esa mujer. Bajó del taxi sobre las 19:20, con la nevera de mano. Entró en el edificio de al lado, ese que todo el mundo sabe que es una tapadera de un banco ilegal de órganos, y salió a los diez minutos sin nevera. Me pareció rarísimo, pero yo no me meto en líos."
 
-1. [Hacer otra pregunta](Menú)
-2. [Terminar interrogatorio](acta)
+1. [Colgar y volver a marcar](Menú)
+2. [Terminar las llamadas](acta)
 
 ## acta
 📋 ANOTA TUS DESCUBRIMIENTOS EN TU HOJA DE PISTAS
